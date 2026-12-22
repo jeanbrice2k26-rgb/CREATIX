@@ -2,28 +2,23 @@
 
 **Vos idées prennent une nouvelle dimension.**
 
-CREATIX est une plateforme numérique conçue pour réunir plusieurs outils complémentaires au même endroit.
+Plateforme numérique à destination des entrepreneurs, commerçants et particuliers. La direction visuelle du projet est futuriste premium, avec une base ivoire, des accents prune/lilas et des éléments graphiques 3D.
 
-## Modules prévus
+## Architecture des pages
+- `index.html` : accueil
+- `services.html` : présentation de l'écosystème
+- `digital.html` : CREATIX DIGITAL (premier module prévu)
+- `store.html` : CREATIX STORE (à venir)
+- `cv.html` : CREATIX CV (à venir)
+- `summary.html` : CREATIX SUMMARY (à venir)
+- `lia.html` : présentation de Lia (interface conversationnelle à venir)
+- `formules.html` : présentation des futures formules (tarifs à définir)
+- `about.html` : à propos
+- `assistance.html` : aide et assistance
+- `espace-client.html` : espace client (non activé)
 
-- **CREATIX DIGITAL** — premier module prévu pour le lancement : flyers, affiches, brochures et cartes de visite.
-- **CREATIX STORE** — création et gestion de boutiques en ligne (à venir).
-- **CREATIX CV** — création de CV professionnels (à venir).
-- **CREATIX SUMMARY** — résumé et simplification de documents (à venir).
+## État
+Interface statique de présentation. Aucun compte, paiement, base de données, commande ou service IA n'est activé. CREATIX DIGITAL est le premier module prioritaire, avec quatre types de supports : flyers, affiches, brochures et cartes de visite. Les autres modules sont visibles mais annoncés comme bientôt disponibles.
 
-Lia est l'assistante commune envisagée pour accompagner les utilisateurs dans les différents modules.
-
-## État du projet
-
-Cette première version est une interface de présentation statique. Elle ne contient pas encore de compte utilisateur, de paiement, de base de données, de formulaire de commande fonctionnel ni d'intégration IA. Ces fonctions seront ajoutées progressivement après définition de l'architecture et des règles de sécurité.
-
-## Fichiers
-
-- `index.html` : page d'accueil.
-- `digital.html` : présentation de CREATIX DIGITAL et de ses quatre supports.
-- `style.css` : identité visuelle et mise en page responsive.
-- `script.js` : interactions simples du menu et année du pied de page.
-
-## Technologies actuelles
-
+## Technologies
 HTML, CSS et JavaScript natifs.
